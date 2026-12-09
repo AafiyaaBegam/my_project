@@ -36,3 +36,17 @@ Fair-play requirements: no task-specific hard-coding, no use of grader/reference
 
 ## Attribution
 The harness plumbing, MCP relay, task bridge, and Antigravity adapter are adapted from Google's official PLE `agy-gemini` sample and retain their Apache-2.0 notices. The task-agent instruction block has been rewritten for evidence traceability and engineering verification.
+
+## Verified status
+
+| Check | Status | Evidence |
+|---|---|---|
+| Python syntax compilation | PASS | GitHub Actions |
+| Repository contract tests | PASS | GitHub Actions |
+| Official PLE `kit validate` | PASS | GitHub Actions, commit `84551030a4fe89eb2c3fa8a839f16f19ca2441af` |
+| Official Docker build and model connectivity | NOT RUN | Requires full local PLE environment and model proxy |
+| WebSocket smoke/cancellation tests | NOT RUN | Requires official kit runtime checks |
+| 29-task dev evaluation | NOT RUN | Requires gated Hugging Face dataset access and model evaluation credentials |
+| Exported artifacts and manifest | NOT GENERATED | Must come from `eval/run.py`; never fabricate |
+
+CI run: https://github.com/AafiyaaBegam/my_project/actions/runs/48242643128
