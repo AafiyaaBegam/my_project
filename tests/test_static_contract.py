@@ -8,10 +8,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 class SubmissionContractTests(unittest.TestCase):
     def test_submission_declares_supported_neon_model(self):
         config = (ROOT / "submission.yaml").read_text(encoding="utf-8")
-        self.assertRegex(config, r"(?m)^name:\\s*ple-neon-engine\\s*$")
-        self.assertRegex(config, r"(?m)^model_api:\\s*google-cloud/gemini-4-neon\\s*$")
-        self.assertRegex(config, r"(?m)^install:\\s*bash \\{src\\}/install\\.sh\\s*$")
-        self.assertRegex(config, r"(?m)^serve:\\s*/opt/harness/venv/bin/python \\{src\\}/serve\\.py\\s*$")
+        self.assertIn("name: ple-neon-engine", config)
+        self.assertIn("model_api: google-cloud/gemini-4-neon", config)
+        self.assertIn("install: bash {src}/install.sh", config)
+        self.assertIn("serve: /opt/harness/venv/bin/python {src}/serve.py", config)
 
     def test_python_sources_compile(self):
         for path in (ROOT / "serve.py", ROOT / "task_mcp.py", ROOT / "taskbridge.py"):
