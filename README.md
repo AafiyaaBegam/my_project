@@ -49,4 +49,4 @@ The harness plumbing, MCP relay, task bridge, and Antigravity adapter are adapte
 | 29-task dev evaluation | NOT RUN | Requires gated Hugging Face dataset access and model evaluation credentials |
 | Exported artifacts and manifest | NOT GENERATED | Must come from `eval/run.py`; never fabricate |
 
-CI run: https://github.com/AafiyaaBegam/my_project/actions/runs/48242643128
+Latest CI run: https://github.com/AafiyaaBegam/my_project/actions/runs/48242703983
