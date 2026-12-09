@@ -1,5 +1,4 @@
 import pathlib
-import re
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -18,14 +17,14 @@ class SubmissionContractTests(unittest.TestCase):
             compile(path.read_text(encoding="utf-8"), str(path), "exec")
 
     def test_engineering_prompt_has_required_controls(self):
-        source = (ROOT / "serve.py").read_text(encoding="utf-8")
+        source = (ROOT / "serve.py").read_text(encoding="utf-8").lower()
         required = [
             "evidence ledger",
             "latest approved revision",
             "dimensional checks",
             "hard safety and feasibility constraints",
-            "Independently verify the work",
-            "Do not fabricate professional approval",
+            "independently verify the work",
+            "do not fabricate professional approval",
         ]
         for phrase in required:
             self.assertIn(phrase, source)
