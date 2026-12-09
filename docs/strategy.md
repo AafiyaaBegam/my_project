@@ -9,7 +9,7 @@ Sources:
 - https://github.com/google-research/ple
 - https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents
 
-## Transferable lessons from 2025 MLE-Bench agent results
+Google's November 2026 announcement also reports that model choice moved scores much more than harness choice in its initial evaluation (up to a 50-point spread across models versus a median 3-point spread across harnesses for the same model). It also reports that the top configuration met 91% of individual constraints on co-authored tasks, but only 41.3% of deliverables passed every hard safety and feasibility check. This is why the strategy prioritizes the strongest supported model and explicit hard-constraint verification, rather than adding agent complexity for its own sake. Source: https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents
 
 MLE-Bench is not the same domain as PLE, so its scores are not directly comparable. It is useful as a reference for agent-system design. Its 2025 results include Neo multi-agent, R&D-Agent, and ML-Master among the leading reported approaches. The leaderboard and released code show that strong systems used structured research/iteration rather than a single unstructured prompt.
 
